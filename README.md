@@ -1,4 +1,4 @@
-# Team She++ — BSCS 3213L Software Engineering Project
+# Team She++
 
 ## Working Agreement
 * **Product Owner (Sprint 1):** Louise Jeanne de Dios
