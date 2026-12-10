@@ -4,12 +4,15 @@
 * **Product Owner (Sprint 1):** Louise Jeanne de Dios
 * **Scrum Master (Sprint 1):** Angel Julliane Mangubat
 * **Developers (Sprint 1):** Nicole Anne Liwag, Lee Michiko Garcia
-* **Where do we talk?** [To be finalized by team]
-* **When do we meet?** [To be finalized by team]
-* **How fast do we reply?** [To be finalized by team]
-* **How do we decide?** [To be finalized by team]
-* **What if someone can't finish a task?** [To be finalized by team]
-* **What if someone stops contributing?** [To be finalized by team]
+
+| Question | Our answer |
+|----------|-----------|
+| Where do we talk? | Messenger group chat for quick updates, GitHub issues for tasks |
+| When do we meet? | Daily Scrum on chat every weekday by 9 PM; sprint meetings on lab day |
+| How fast do we reply? | Within 24 hours on school days |
+| How do we decide? | Discuss, then majority vote. The Product Owner breaks ties on priorities. |
+| What if someone can't finish a task? | Tell the Scrum Master at least 2 days before the deadline |
+| What if someone stops contributing? | Team talks to them first, then tells the instructor |
 
 ## Definition of Done
 - [ ] Meets the acceptance criteria in the issue
