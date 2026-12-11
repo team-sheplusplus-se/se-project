@@ -7,20 +7,20 @@
 
 | Question | Our answer |
 |----------|-----------|
-| Where do we talk? | Messenger group chat for quick updates, GitHub issues for tasks |
-| When do we meet? | Daily Scrum on chat every weekday by 9 PM; sprint meetings on lab day |
-| How fast do we reply? | Within 24 hours on school days |
-| How do we decide? | Discuss, then majority vote. The Product Owner breaks ties on priorities. |
-| What if someone can't finish a task? | Tell the Scrum Master at least 2 days before the deadline |
-| What if someone stops contributing? | Team talks to them first, then tells the instructor |
+| Where do we talk? | Our **Messenger group chat** for quick daily coordination and updates; **GitHub Issues** for task tracking, file comments, and formal decisions. |
+| When do we meet? | Asynchronous check-ins in the afternoon and evening on Messenger; **in-person Sprint Planning, Review, and Retrospective** every **Thursday** during Software Engineering lab class. |
+| How fast do we reply? | Within **1 hour** on Messenger during active hours (afternoons and evenings), and within **12 hours** on GitHub Issues. |
+| How do we decide? | Open discussion followed by a **majority vote** among all 4 members. If a priority vote ties, the current sprint's **Product Owner** breaks the tie. |
+| What if someone can't finish a task? | Notify the **Scrum Master** and team in Messenger at least **2 to 3 days before the sprint deadline** so we can break down the task, pair up, or adjust scope early. |
+| What if someone stops contributing? | The Scrum Master and team reach out directly in Messenger first to check for blockers or workload issues; if there is still no response or progress, we escalate to our instructor. |
 
 ## Definition of Done
-- [ ] Meets the acceptance criteria in the issue
-- [ ] Reviewed by at least one other team member
-- [ ] All tests pass with no breaking errors
-- [ ] No passwords, tokens, or personal data (RA 10173 compliance) in the code
-- [ ] README or documentation updated if anything changed
-- [ ] AI use recorded in `AI_LOG.md`
+- [ ] Meets all acceptance criteria written in the GitHub issue
+- [ ] Code or documentation reviewed and approved by at least one teammate before merging from `Review` to `Done`
+- [ ] Runs cleanly with no console, build, or breaking errors
+- [ ] No passwords, tokens, or sensitive personal data committed in the repository
+- [ ] Relevant documentation (`README.md`, `PROCESS.md`, or `INTERVIEW.md`) updated if anything changed
+- [ ] Any AI assistance used is recorded in `AI_LOG.md`
 
 ## Team Reflection
 1. **Hardest Agile value from the Manifesto:** [2–3 sentences]
