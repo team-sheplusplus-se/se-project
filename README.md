@@ -23,6 +23,6 @@
 - [ ] Any AI assistance used is recorded in `AI_LOG.md`
 
 ## Team Reflection
-1. **Hardest Agile value from the Manifesto:** [2–3 sentences]
+1. **Hardest Agile value from the Manifesto:** Customer collaboration over contract negotiation will be the hardest for our team. Although we have confirmed interviewees from a PWD organization, they may not be actual users of the system, and their availability may vary. We will need to find ways to gather feedback from actual PWD users throughout development, such as through online forms or surveys, even though frequent responses are not guaranteed.
 2. **Risk the AI got wrong or exaggerated:** [2–3 sentences]
 3. **How the Scrum Master handles a task stuck in In Progress:** If a task stays stuck in In Progress for over two days, the Scrum Master will check in with the assignee to find out what is blocking them. From there, the Scrum Master will help break the task into smaller steps, pair them with a teammate for help, or ask the Product Owner to adjust priorities so we stay on schedule.
