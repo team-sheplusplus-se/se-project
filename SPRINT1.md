@@ -2,7 +2,7 @@
 
 Dates: December 10, 2026 to December 24, 2026
 
-Sprint Goal: By the end of Sprint 1, a PWD member can create an account, log in and log out, and see the available assistance programs.
+Sprint Goal: By the end of Sprint 1, a PWD member can create an account, log in and log out, and browse a starter list of available assistance programs using test data while user interviews are finalized.
 
 ## Capacity notes
 - Louise Jeanne de Dios: about 5 to 8 hours per week; no conflicts reported; Sprint 1 ends on December 24, the day before Christmas
