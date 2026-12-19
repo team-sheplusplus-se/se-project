@@ -45,7 +45,26 @@ This log documents all AI tools used by **Team She++** throughout the project, a
 - Produced **4 Epics** (*Member Registration & Profile Management*, *Online Assistance Requests*, *Request Status Tracking*, and *Admin Dashboard & Verification*) and **12+ prioritized Backlog Items**, each with an `Epic: #<number>` reference, a user story, and a testable `Done when:` acceptance criterion.
 
 **What We Checked & Changed:**
-- Reviewed `CHARTER.md` against the Lab 3 checkpoint and confirmed it had all **five sections**, at least **4 in-scope features**, at least **3 out-of-scopgie features**, and at least **2 checkable success criteria**.
+- Reviewed `CHARTER.md` against the Lab 3 checkpoint and confirmed it had all **five sections**, at least **4 in-scope features**, at least **3 out-of-scope features**, and at least **2 checkable success criteria**.
 - Replaced every bracketed placeholder under **Constraints** with our actual last sprint end date, weekly team hours, and chosen tech stack and hosting, and updated the `*(to confirm)*` tags based on our Sprint 0 findings.
 - Created the `epic` label and all **4 Epic issues** in GitHub first, then replaced every `#<Epic number>` placeholder in the 12 Backlog Items with the actual issue numbers.
 - Added all Epics and Backlog Items to the Project Board under **Backlog**, verified that each item was small enough to finish in a few days, and had the Product Owner finalize the priority order with the Epics placed at the bottom.
+
+---
+
+## 3. Team Entry — Lab 3, Part 7: AI Estimate Comparison (`ESTIMATES.md`)
+
+- **Date:** December 19, 2026
+- **Tool Used:** Gemini (Google)
+- **Contributors:** Louise Jeanne de Dios, Angel Julliane Mangubat, Lee Michiko Garcia, Nicole Anne Liwag
+
+**Prompt Used:**
+> "Estimate these 12 backlog items (#11–#22) for the Ably PWD Assistance Management System using Fibonacci story points (1, 2, 3, 5, 8, 13), with #13 (view available assistance programs) = 2 points as the reference item. Our stack is HTML, CSS, JavaScript, Supabase (database & auth), Git/GitHub, and Vercel."
+
+**What the AI Gave Us:**
+- Provided independent story-point estimates for all 12 backlog items (#11–#22), totaling 52 points, calibrated to plain HTML/CSS/JS + Supabase.
+
+**What We Checked & Changed:**
+- Compared the AI's estimates against our team's Planning Poker final estimates in `ESTIMATES.md` (55 points total).
+- Identified and documented the **3 biggest gaps** (#12 Log in and log out: team 8 vs. AI 5; #18 Attach a supporting document: team 8 vs. AI 5; #20 Validation errors: team 5 vs. AI 3).
+- Decided **not to change** any of our team estimates because the gaps came from our experience level with sessions/file uploads, our chosen stack (no CSS framework), and accessibility needs for PWD users.
