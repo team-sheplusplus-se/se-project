@@ -62,9 +62,9 @@ This log documents all AI tools used by **Team She++** throughout the project, a
 > "Estimate these 12 backlog items (#11–#22) for the Ably PWD Assistance Management System using Fibonacci story points (1, 2, 3, 5, 8, 13), with #13 (view available assistance programs) = 2 points as the reference item. Our stack is HTML, CSS, JavaScript, Supabase (database & auth), Git/GitHub, and Vercel."
 
 **What the AI Gave Us:**
-- Provided independent story-point estimates for all 12 backlog items (#11–#22), totaling 52 points, calibrated to plain HTML/CSS/JS + Supabase.
+- Provided independent story-point estimates and reasons calibrated to plain HTML/CSS/JS + Supabase for 8 backlog items (`#11`, `#12`, `#14`, `#16`, `#17`, `#18`, `#20`, `#21`), totaling **36 points** (compared to our team's **44 points** on those same 8 items).
 
 **What We Checked & Changed:**
 - Compared the AI's estimates against our team's Planning Poker final estimates in `ESTIMATES.md` (55 points total).
 - Identified and documented the **3 biggest gaps** (#12 Log in and log out: team 8 vs. AI 5; #18 Attach a supporting document: team 8 vs. AI 5; #20 Validation errors: team 5 vs. AI 3).
-- Decided **not to change** any of our team estimates because the gaps came from our experience level with sessions/file uploads, our chosen stack (no CSS framework), and accessibility needs for PWD users.
+- Decided **not to change** any of our team estimates because the gaps came from our experience level, tools, and accessibility needs for PWD users.
