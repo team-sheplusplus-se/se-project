@@ -26,42 +26,26 @@ This log documents all AI tools used by **Team She++** throughout the project, a
 - Selected our own Top 3 risks with concrete mitigations and authored full **RA 10173 (Data Privacy Act)** compliance checks for both ideas.
 
 ---
-<<<<<<< Updated upstream
-=======
 
 ## 2. Team Entry — Lab 3: Project Charter & Backlog Breakdown (`CHARTER.md` & GitHub Issues)
-
 
 - **Date:** December 18, 2026
 - **Tool Used:** Gemini (Google)
 - **Contributors:** Louise Jeanne de Dios, Angel Julliane Mangubat, Lee Michiko Garcia, Nicole Anne Liwag
 
-
 **Prompts Used:**
-
-
 > **Prompt 1 (Project Name & Tagline):** "Here is a student software project idea: Problem: Persons with disabilities (PWDs) may have difficulty finding, requesting, and accessing the assistance and services available to them. Users: Persons with disabilities, caregivers, social workers, and local government personnel. Main features: PWD registration and profile management; online assistance requests; tracking of request status; information about available programs, benefits, and services; management of PWD assistance records; notifications about request updates. Suggest a simple, meaningful, one-word tech-style project name and tagline for this system."
-
 
 > **Prompt 2 (Part 1: `CHARTER.md`):** "Here is a student software project named Ably: Problem: Persons with disabilities (PWDs) may have difficulty finding, requesting, and accessing the assistance and services available to them. Users: Persons with disabilities, caregivers, social workers, and local government personnel. Main features: PWD registration and profile management; online assistance requests; tracking of request status; information about available programs, benefits, and services; management of PWD assistance records; notifications about request updates. Draft `CHARTER.md` following the attached Lab 3 Part 1 template, with these sections: Vision, Users, MVP Scope, Success Criteria, and Constraints."
 
-
 > **Prompt 3 (Part 2: Epics & Backlog Items):** "Here is the project charter for Ably, a PWD Assistance Management System for a team of 4-5 students building it in one semester. Using the attached Lab 3 Part 2 instructions, break the MVP scope into 3–5 Epics and at least 12 Backlog Items in priority order. Use the required user story and 'Done when' format for each item. Format the output in plain text suitable for GitHub Issues."
 
-
 **What the AI Gave Us:**
-
-
 - Drafted a complete `CHARTER.md` containing a one-sentence vision, target users, in-scope and out-of-scope MVP features, measurable success criteria, and project constraints.
 - Produced **4 Epics** (*Member Registration & Profile Management*, *Online Assistance Requests*, *Request Status Tracking*, and *Admin Dashboard & Verification*) and **12+ prioritized Backlog Items**, each with an `Epic: #<number>` reference, a user story, and a testable `Done when:` acceptance criterion.
 
-
 **What We Checked & Changed:**
-
-
 - Reviewed `CHARTER.md` against the Lab 3 checkpoint and confirmed it had all **five sections**, at least **4 in-scope features**, at least **3 out-of-scopgie features**, and at least **2 checkable success criteria**.
 - Replaced every bracketed placeholder under **Constraints** with our actual last sprint end date, weekly team hours, and chosen tech stack and hosting, and updated the `*(to confirm)*` tags based on our Sprint 0 findings.
 - Created the `epic` label and all **4 Epic issues** in GitHub first, then replaced every `#<Epic number>` placeholder in the 12 Backlog Items with the actual issue numbers.
 - Added all Epics and Backlog Items to the Project Board under **Backlog**, verified that each item was small enough to finish in a few days, and had the Product Owner finalize the priority order with the Epics placed at the bottom.
-
->>>>>>> Stashed changes
