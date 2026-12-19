@@ -16,16 +16,17 @@ In scope:
 - Accessible UI following basic WCAG readability and navigation standards
  
 Out of scope (for now):
-- 
-- 
-- 
+- Automated SMS, email, or push notification alerts (status updates are viewed inside the portal)
+- Native mobile apps for iOS/Android (web-only and mobile-responsive for MVP)
+- Direct online cash disbursement or e-wallet/bank payout integrations
+- AI-based document or PWD ID authenticity verification
  
 ## Success criteria
-- 
-- 
-- 
+- At least 5 test users (PWDs or representatives) successfully register and submit an assistance request without needing step-by-step guidance.
+- An admin user can review a submitted request, update its status, and have that change reflect on the user's tracking page in under 2 minutes.
+- All core pages display cleanly with no broken layouts or overlapping text on both laptop and mobile screens. 
  
 ## Constraints
-- Deadline: 
+- Deadline: April 1, 2027 (end of Sprint 8)
 - Team: 4 members (Louise Jeanne de Dios, Angel Julliane Mangubat, Lee Michiko Garcia, Nicole Anne Liwag), about 5 to 8 hours per week each
-- Tools:
+- Tools: HTML, CSS, JavaScript, Supabase (database & auth), Git/GitHub, and Vercel (hosting)
